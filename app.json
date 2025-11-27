@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Quran 16 Lines Colored Tajweedi",
+    "slug": "quran-16-lines-colored-tajweedi",
+    "owner": "muhammad2097",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#044b2f"
+    },
+    "android": {
+      "jsEngine": "hermes",
+      "package": "com.muhammad2097.quran16linescoloredtajweedi",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.muhammad2097.quran16linesurdu",
+      "buildNumber": "1.0.0"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ff4c0a12-45d5-4f2c-948b-68927730f84d"
+      }
+    }
+  }
+}
